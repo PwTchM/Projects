@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THUSA | Onsite Resource Feedback</title>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="logo">
+      <img src="assets/img/thusa-logo.png" alt="THUSA" style="height:46px;width:auto">
+    </div>
+    <div class="site">thusamsp.com</div>
+  </div>
+  <div class="hero">
+    <h1>Onsite Resource <span>Feedback</span></h1>
+    <p>Thank you for taking a moment to tell us how our onsite team is doing. Your feedback helps us keep delivering a premium service at your site.</p>
+  </div>
+</header>
+
+<main>
+  <div class="card">
+    <form id="fbForm" action="https://formsubmit.co/farai.pawandiwa@thusa.co.za" method="POST" novalidate>
+      <!-- Email delivery settings -->
+      <input type="hidden" name="_cc" value="hr@thusa.co.za">
+      <input type="hidden" name="_subject" value="New THUSA Onsite Resource Feedback Submission">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+      <div class="section-title">Your details</div>
+      <div class="grid">
+        <div class="field">
+          <label for="company">Company <span class="req">*</span></label>
+          <input id="company" name="Company" required autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="name">Your name <span class="req">*</span></label>
+          <input id="name" name="Name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="opt">(optional)</span></label>
+          <input id="email" name="email" type="email" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="resource">Onsite resource name(s) <span class="opt">(optional)</span></label>
+          <input id="resource" name="Onsite Resource">
+        </div>
+      </div>
+
+      <div class="section-title">Rate our service</div>
+      <div class="scale-note"><span class="dot">i</span><span>Please rate each question from <b>1 to 5</b> &nbsp;(1 = poor, 5 = excellent).</span></div>
+
+      <div id="questions"></div>
+
+      <div class="field full" style="margin-top:8px">
+        <label for="comments">Anything you'd like to add about the resource(s) at your site? <span class="opt">(optional)</span></label>
+        <textarea id="comments" name="Additional Comments" placeholder="Share any compliments, concerns or suggestions..."></textarea>
+      </div>
+
+      <div class="actions">
+        <p class="privacy">Your responses are sent securely to THUSA's Customer Success and HR teams and are used only to improve our onsite service.</p>
+        <button type="submit" id="submitBtn">Submit feedback</button>
+      </div>
+      <p class="fail" id="failMsg">Something went wrong sending your feedback. Please try again, or email farai.pawandiwa@thusa.co.za.</p>
+    </form>
+
+    <div class="thanks" id="thanks">
+      <div class="dot big">&#10003;</div>
+      <h2>Thank you!</h2>
+      <p>Your feedback has been received. We appreciate you helping us make IT work.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  &copy; <span id="yr"></span> Thusa Business Support (Pty) Ltd &middot; 6 Nokwe Avenue, Umhlanga Ridge, Durban &middot; <b>making IT work.</b>
+</footer>
+
+<script src="assets/js/form.js"></script>
+</body>
+</html>
